@@ -33,3 +33,7 @@ build/
 # Temporary files
 *.log
 .cache/
+
+# Compiled executables
+/cpu_engine
+/gpu_engine

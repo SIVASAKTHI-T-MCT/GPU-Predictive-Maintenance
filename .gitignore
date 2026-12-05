@@ -46,3 +46,6 @@ build/
 
 /benchmark_warp
 /optimized_engine
+
+/fft_engine
+/gpu_fft_amplitudes.bin

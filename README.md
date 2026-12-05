@@ -200,6 +200,11 @@ Use the coursebook as a reference, not a prerequisite checklist. Build a functio
 Starter prompt for the first module:
 
 > Help me implement M1 of this README on Ubuntu 22.04. Use CWRU real vibration recordings, not invented fault data. Start with a small Python loader and plots for one healthy and one fault recording, inspect actual MAT keys and metadata, and then build a reusable manifest and CPU feature reference. Give me file contents and terminal commands one functional module at a time, explain key decisions, and provide tests. When I send errors, diagnose the root cause instead of replacing the whole project. Do not invent benchmark or model results. We will move to C++/CUDA once the CPU reference is validated.
+## 14.github push
+
+git add .
+git commit -m "Describe the completed feature"
+git push
 
 ## References
 

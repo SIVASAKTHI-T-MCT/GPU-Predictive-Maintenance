@@ -43,3 +43,6 @@ build/
 
 /benchmark_streams
 /benchmark_precision
+
+/benchmark_warp
+/optimized_engine

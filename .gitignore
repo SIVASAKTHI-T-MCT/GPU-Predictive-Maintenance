@@ -37,3 +37,6 @@ build/
 # Compiled executables
 /cpu_engine
 /gpu_engine
+
+/benchmark
+/benchmark_pinned

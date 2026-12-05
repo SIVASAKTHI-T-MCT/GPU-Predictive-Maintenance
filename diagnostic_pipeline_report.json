@@ -1,0 +1,12 @@
+{
+    "windows": 32,
+    "feature_count": 33,
+    "cuda_python_agreement": 1.0,
+    "maximum_probability_error": 1.148475116119485e-07,
+    "random_forest_cuda_agreement": 1.0,
+    "timings": {
+        "feature_extraction_ms": 22.234182999909535,
+        "inference_process_ms": 266.4251559999684,
+        "total_diagnostic_ms": 289.4731179999326
+    }
+}

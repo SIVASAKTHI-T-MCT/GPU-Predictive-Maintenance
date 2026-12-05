@@ -51,3 +51,6 @@ build/
 /gpu_fft_amplitudes.bin
 
 /inference_engine
+
+/predict_cuda
+/libcuda_predict.so

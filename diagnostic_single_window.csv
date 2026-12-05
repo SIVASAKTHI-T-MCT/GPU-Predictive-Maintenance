@@ -1,0 +1,2 @@
+window_id,rpm,raw_rms,raw_peak,predicted_label,predicted_condition,model_probability,p_healthy,p_inner,p_ball,p_outer,python_lr_prediction,random_forest_prediction,model_agreement,actual_label,recording_id,motor_load_hp
+0,1796.0,0.0717011397323189,0.2502118647098541,0,Healthy,0.99997747,0.99997747,5.0650436e-07,1.7925187e-05,4.195156e-06,0,0,True,0,97,0

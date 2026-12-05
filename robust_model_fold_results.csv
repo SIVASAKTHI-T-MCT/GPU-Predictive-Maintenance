@@ -1,0 +1,1089 @@
+configuration,model,experiment,test_load_hp,repeat,accuracy,macro_f1
+Raw 7,Logistic Regression,Clean,0,1,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,Clean,0,1,1.0,1.0
+Raw 33,Logistic Regression,Clean,0,1,1.0,1.0
+Raw 33,Random Forest,Clean,0,1,1.0,1.0
+Normalized 33,Logistic Regression,Clean,0,1,1.0,1.0
+Normalized 33,Random Forest,Clean,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Clean,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Clean,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,0,1,0.6732673267326733,0.5962355798421373
+Raw 7,Random Forest,SNR 30 dB,0,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,0,1,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,0,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,0,1,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,0,2,0.6732673267326733,0.5962355798421373
+Raw 7,Random Forest,SNR 30 dB,0,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,0,2,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,0,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,0,2,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,0,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,0,3,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 30 dB,0,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,0,3,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,0,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,0,3,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,0,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,0,4,0.6732673267326733,0.5962355798421373
+Raw 7,Random Forest,SNR 30 dB,0,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,0,4,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,0,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,0,4,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,0,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,0,5,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 30 dB,0,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,0,5,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,0,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,0,5,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,0,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,0,1,0.6732673267326733,0.5962355798421373
+Raw 7,Random Forest,SNR 20 dB,0,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,0,1,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,0,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,0,1,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,0,2,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 20 dB,0,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,0,2,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,0,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,0,2,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,0,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,0,3,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 20 dB,0,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,0,3,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,0,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,0,3,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,0,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,0,4,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 20 dB,0,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,0,4,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,0,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,0,4,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,0,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,0,5,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 20 dB,0,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,0,5,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,0,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,0,5,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,0,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,0,1,0.6336633663366337,0.5676923076923077
+Raw 7,Random Forest,SNR 10 dB,0,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,0,1,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,0,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,0,1,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,0,2,0.6534653465346535,0.5822649572649572
+Raw 7,Random Forest,SNR 10 dB,0,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,0,2,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,0,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,0,2,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,0,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,0,3,0.6237623762376238,0.5601422387136673
+Raw 7,Random Forest,SNR 10 dB,0,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,0,3,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,0,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,0,3,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,0,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,0,4,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 10 dB,0,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,0,4,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,0,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,0,4,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,0,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,0,5,0.6633663366336634,0.5893183201460743
+Raw 7,Random Forest,SNR 10 dB,0,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,0,5,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,0,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,0,5,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,0,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,0,1,0.5841584158415841,0.5277777777777778
+Raw 7,Random Forest,SNR 5 dB,0,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,0,1,0.9900990099009901,0.9869933454325469
+Raw 33,Random Forest,SNR 5 dB,0,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,0,1,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,0,2,0.6039603960396039,0.5444305381727159
+Raw 7,Random Forest,SNR 5 dB,0,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,0,2,0.9900990099009901,0.9869933454325469
+Raw 33,Random Forest,SNR 5 dB,0,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,0,2,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,0,2,0.9801980198019802,0.9827380952380953
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,0,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,0,3,0.6138613861386139,0.5523942786069651
+Raw 7,Random Forest,SNR 5 dB,0,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,0,3,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,0,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,0,3,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,0,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,0,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,0,4,0.6039603960396039,0.5444305381727159
+Raw 7,Random Forest,SNR 5 dB,0,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,0,4,0.9900990099009901,0.9869933454325469
+Raw 33,Random Forest,SNR 5 dB,0,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,0,4,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,0,4,0.9900990099009901,0.9913767469521261
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,0,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,0,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,0,5,0.6237623762376238,0.5601422387136673
+Raw 7,Random Forest,SNR 5 dB,0,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,0,5,0.9900990099009901,0.9869933454325469
+Raw 33,Random Forest,SNR 5 dB,0,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,0,5,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,0,5,0.9900990099009901,0.9913767469521261
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,0,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,0,1,0.5445544554455446,0.49093605800922874
+Raw 7,Random Forest,SNR 0 dB,0,1,0.9207920792079208,0.8696969696969697
+Raw 33,Logistic Regression,SNR 0 dB,0,1,0.504950495049505,0.44785169785169787
+Raw 33,Random Forest,SNR 0 dB,0,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,0,1,0.8316831683168316,0.8181987634115293
+Normalized 33,Random Forest,SNR 0 dB,0,1,0.7623762376237624,0.7497016695346201
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,0,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,0,2,0.594059405940594,0.536231884057971
+Raw 7,Random Forest,SNR 0 dB,0,2,0.9207920792079208,0.8696969696969697
+Raw 33,Logistic Regression,SNR 0 dB,0,2,0.5544554455445545,0.5006523157208089
+Raw 33,Random Forest,SNR 0 dB,0,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,0,2,0.8811881188118812,0.8664814814814814
+Normalized 33,Random Forest,SNR 0 dB,0,2,0.7524752475247525,0.7326897653844212
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,0,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,0,3,0.5742574257425742,0.5190460947503202
+Raw 7,Random Forest,SNR 0 dB,0,3,0.9405940594059405,0.9083806818181819
+Raw 33,Logistic Regression,SNR 0 dB,0,3,0.5544554455445545,0.5006523157208089
+Raw 33,Random Forest,SNR 0 dB,0,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,0,3,0.8712871287128713,0.856294821451616
+Normalized 33,Random Forest,SNR 0 dB,0,3,0.7821782178217822,0.7704834829548789
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,0,3,0.9900990099009901,0.9865034526051475
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,0,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,0,4,0.6039603960396039,0.5444305381727159
+Raw 7,Random Forest,SNR 0 dB,0,4,0.9306930693069307,0.8897435897435897
+Raw 33,Logistic Regression,SNR 0 dB,0,4,0.5247524752475248,0.47031039136302294
+Raw 33,Random Forest,SNR 0 dB,0,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,0,4,0.8712871287128713,0.8532924975906295
+Normalized 33,Random Forest,SNR 0 dB,0,4,0.8217821782178217,0.8214523300410684
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,0,4,0.9900990099009901,0.9865034526051475
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,0,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,0,5,0.5841584158415841,0.5277777777777778
+Raw 7,Random Forest,SNR 0 dB,0,5,0.9306930693069307,0.8897435897435897
+Raw 33,Logistic Regression,SNR 0 dB,0,5,0.5544554455445545,0.5006523157208089
+Raw 33,Random Forest,SNR 0 dB,0,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,0,5,0.8514851485148515,0.8380261764813259
+Normalized 33,Random Forest,SNR 0 dB,0,5,0.801980198019802,0.795163761188102
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,0,5,1.0,1.0
+Raw 7,Logistic Regression,Gain 0.5x,0,1,0.5346534653465347,0.35049019607843135
+Raw 7,Random Forest,Gain 0.5x,0,1,0.13861386138613863,0.12280701754385964
+Raw 33,Logistic Regression,Gain 0.5x,0,1,1.0,1.0
+Raw 33,Random Forest,Gain 0.5x,0,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 0.5x,0,1,1.0,1.0
+Normalized 33,Random Forest,Gain 0.5x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 0.5x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 0.5x,0,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 1.5x,0,1,0.4752475247524752,0.40994916485112565
+Raw 7,Random Forest,Gain 1.5x,0,1,0.8613861386138614,0.7013888888888888
+Raw 33,Logistic Regression,Gain 1.5x,0,1,1.0,1.0
+Raw 33,Random Forest,Gain 1.5x,0,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 1.5x,0,1,1.0,1.0
+Normalized 33,Random Forest,Gain 1.5x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 1.5x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 1.5x,0,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 2x,0,1,0.42574257425742573,0.29373065015479877
+Raw 7,Random Forest,Gain 2x,0,1,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Gain 2x,0,1,1.0,1.0
+Raw 33,Random Forest,Gain 2x,0,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 2x,0,1,1.0,1.0
+Normalized 33,Random Forest,Gain 2x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 2x,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 2x,0,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,0,1,0.42574257425742573,0.2892943063352045
+Raw 7,Random Forest,Combined disturbance,0,1,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,0,1,0.7722772277227723,0.72296918767507
+Raw 33,Random Forest,Combined disturbance,0,1,0.9702970297029703,0.9740685543964233
+Normalized 33,Logistic Regression,Combined disturbance,0,1,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,0,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,0,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,0,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,0,2,0.42574257425742573,0.2894736842105263
+Raw 7,Random Forest,Combined disturbance,0,2,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,0,2,0.7821782178217822,0.7372222222222222
+Raw 33,Random Forest,Combined disturbance,0,2,0.9603960396039604,0.965352449223417
+Normalized 33,Logistic Regression,Combined disturbance,0,2,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,0,2,0.9801980198019802,0.9827380952380953
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,0,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,0,2,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,0,3,0.42574257425742573,0.2894736842105263
+Raw 7,Random Forest,Combined disturbance,0,3,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,0,3,0.7722772277227723,0.72296918767507
+Raw 33,Random Forest,Combined disturbance,0,3,0.9504950495049505,0.9565738244983528
+Normalized 33,Logistic Regression,Combined disturbance,0,3,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,0,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,0,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,0,3,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,0,4,0.42574257425742573,0.2892943063352045
+Raw 7,Random Forest,Combined disturbance,0,4,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,0,4,0.7623762376237624,0.7081447963800904
+Raw 33,Random Forest,Combined disturbance,0,4,0.9801980198019802,0.9827380952380953
+Normalized 33,Logistic Regression,Combined disturbance,0,4,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,0,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,0,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,0,4,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,0,5,0.42574257425742573,0.2892943063352045
+Raw 7,Random Forest,Combined disturbance,0,5,0.2871287128712871,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,0,5,0.7920792079207921,0.7509652509652509
+Raw 33,Random Forest,Combined disturbance,0,5,0.9702970297029703,0.9740685543964233
+Normalized 33,Logistic Regression,Combined disturbance,0,5,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,0,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,0,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,0,5,1.0,1.0
+Raw 7,Logistic Regression,Clean,1,1,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,Clean,1,1,1.0,1.0
+Raw 33,Logistic Regression,Clean,1,1,1.0,1.0
+Raw 33,Random Forest,Clean,1,1,1.0,1.0
+Normalized 33,Logistic Regression,Clean,1,1,1.0,1.0
+Normalized 33,Random Forest,Clean,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Clean,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Clean,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,1,1,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,1,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,1,1,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,1,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,1,1,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,1,2,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,1,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,1,2,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,1,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,1,2,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,1,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,1,3,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 30 dB,1,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,1,3,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,1,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,1,3,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,1,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,1,4,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 30 dB,1,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,1,4,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,1,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,1,4,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,1,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,1,5,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,1,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,1,5,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,1,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,1,5,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,1,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,1,1,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 20 dB,1,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,1,1,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,1,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,1,1,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,1,2,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 20 dB,1,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,1,2,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,1,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,1,2,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,1,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,1,3,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 20 dB,1,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,1,3,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,1,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,1,3,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,1,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,1,4,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,1,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,1,4,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,1,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,1,4,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,1,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,1,5,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 20 dB,1,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,1,5,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,1,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,1,5,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,1,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,1,1,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,1,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,1,1,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,1,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,1,1,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,1,2,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,1,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,1,2,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,1,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,1,2,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,1,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,1,3,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,1,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,1,3,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,1,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,1,3,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,1,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,1,4,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,1,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,1,4,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,1,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,1,4,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,1,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,1,5,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,1,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,1,5,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,1,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,1,5,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,1,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,1,1,0.9827586206896551,0.9827380952380953
+Raw 7,Random Forest,SNR 5 dB,1,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,1,1,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,1,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,1,1,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,1,2,0.9741379310344828,0.9740685543964231
+Raw 7,Random Forest,SNR 5 dB,1,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,1,2,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,SNR 5 dB,1,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,1,2,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,1,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,1,3,0.9827586206896551,0.9827380952380953
+Raw 7,Random Forest,SNR 5 dB,1,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,1,3,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,1,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,1,3,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,1,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,1,4,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 5 dB,1,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,1,4,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,SNR 5 dB,1,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,1,4,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,1,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,1,5,1.0,1.0
+Raw 7,Random Forest,SNR 5 dB,1,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,1,5,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,SNR 5 dB,1,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,1,5,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,1,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,1,1,0.8103448275862069,0.7784722222222222
+Raw 7,Random Forest,SNR 0 dB,1,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,1,1,0.646551724137931,0.5812472551602986
+Raw 33,Random Forest,SNR 0 dB,1,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,1,1,0.7241379310344828,0.7206349206349206
+Normalized 33,Random Forest,SNR 0 dB,1,1,0.49137931034482757,0.3695456590193432
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,1,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,1,2,0.7758620689655172,0.7194940476190477
+Raw 7,Random Forest,SNR 0 dB,1,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,1,2,0.6637931034482759,0.5974012027491409
+Raw 33,Random Forest,SNR 0 dB,1,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,1,2,0.7155172413793104,0.7055334966351915
+Normalized 33,Random Forest,SNR 0 dB,1,2,0.5,0.375
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,1,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,1,3,0.7672413793103449,0.7130772703818369
+Raw 7,Random Forest,SNR 0 dB,1,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,1,3,0.646551724137931,0.5812472551602986
+Raw 33,Random Forest,SNR 0 dB,1,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,1,3,0.75,0.7477907387769529
+Normalized 33,Random Forest,SNR 0 dB,1,3,0.5,0.375
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,1,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,1,4,0.8103448275862069,0.7784722222222222
+Raw 7,Random Forest,SNR 0 dB,1,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,1,4,0.6810344827586207,0.6126315789473684
+Raw 33,Random Forest,SNR 0 dB,1,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,1,4,0.6982758620689655,0.6897554419092579
+Normalized 33,Random Forest,SNR 0 dB,1,4,0.5,0.375
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,1,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,1,5,0.7758620689655172,0.7194940476190477
+Raw 7,Random Forest,SNR 0 dB,1,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,1,5,0.6551724137931034,0.5894485453755971
+Raw 33,Random Forest,SNR 0 dB,1,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,1,5,0.6724137931034483,0.6569627192982457
+Normalized 33,Random Forest,SNR 0 dB,1,5,0.4827586206896552,0.363952784503632
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,1,5,1.0,1.0
+Raw 7,Logistic Regression,Gain 0.5x,1,1,0.7155172413793104,0.6320191158900836
+Raw 7,Random Forest,Gain 0.5x,1,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Gain 0.5x,1,1,1.0,1.0
+Raw 33,Random Forest,Gain 0.5x,1,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 0.5x,1,1,1.0,1.0
+Normalized 33,Random Forest,Gain 0.5x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 0.5x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 0.5x,1,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 1.5x,1,1,1.0,1.0
+Raw 7,Random Forest,Gain 1.5x,1,1,0.9827586206896551,0.9827380952380953
+Raw 33,Logistic Regression,Gain 1.5x,1,1,1.0,1.0
+Raw 33,Random Forest,Gain 1.5x,1,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 1.5x,1,1,1.0,1.0
+Normalized 33,Random Forest,Gain 1.5x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 1.5x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 1.5x,1,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 2x,1,1,0.75,0.6666666666666666
+Raw 7,Random Forest,Gain 2x,1,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Gain 2x,1,1,1.0,1.0
+Raw 33,Random Forest,Gain 2x,1,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 2x,1,1,1.0,1.0
+Normalized 33,Random Forest,Gain 2x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 2x,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 2x,1,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,1,1,0.7155172413793104,0.6320191158900836
+Raw 7,Random Forest,Combined disturbance,1,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,1,1,0.9655172413793104,0.9649491113786751
+Raw 33,Random Forest,Combined disturbance,1,1,0.8620689655172413,0.8507078507078507
+Normalized 33,Logistic Regression,Combined disturbance,1,1,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,1,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,1,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,1,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,1,2,0.7327586206896551,0.6494047619047619
+Raw 7,Random Forest,Combined disturbance,1,2,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,1,2,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,Combined disturbance,1,2,0.8879310344827587,0.8820031298904538
+Normalized 33,Logistic Regression,Combined disturbance,1,2,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,1,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,1,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,1,2,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,1,3,0.7155172413793104,0.6320191158900836
+Raw 7,Random Forest,Combined disturbance,1,3,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,1,3,0.9655172413793104,0.965352449223417
+Raw 33,Random Forest,Combined disturbance,1,3,0.9137931034482759,0.9111519607843137
+Normalized 33,Logistic Regression,Combined disturbance,1,3,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,1,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,1,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,1,3,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,1,4,0.7241379310344828,0.6407352210630899
+Raw 7,Random Forest,Combined disturbance,1,4,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,1,4,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,Combined disturbance,1,4,0.896551724137931,0.8919254658385094
+Normalized 33,Logistic Regression,Combined disturbance,1,4,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,1,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,1,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,1,4,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,1,5,0.7155172413793104,0.6363636363636364
+Raw 7,Random Forest,Combined disturbance,1,5,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,1,5,0.9741379310344828,0.9740685543964233
+Raw 33,Random Forest,Combined disturbance,1,5,0.9051724137931034,0.9016342892383595
+Normalized 33,Logistic Regression,Combined disturbance,1,5,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,1,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,1,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,1,5,1.0,1.0
+Raw 7,Logistic Regression,Clean,2,1,1.0,1.0
+Raw 7,Random Forest,Clean,2,1,1.0,1.0
+Raw 33,Logistic Regression,Clean,2,1,1.0,1.0
+Raw 33,Random Forest,Clean,2,1,1.0,1.0
+Normalized 33,Logistic Regression,Clean,2,1,1.0,1.0
+Normalized 33,Random Forest,Clean,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Clean,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Clean,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,2,1,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,2,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,2,1,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,2,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,2,1,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,2,2,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,2,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,2,2,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,2,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,2,2,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,2,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,2,3,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,2,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,2,3,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,2,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,2,3,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,2,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,2,4,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,2,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,2,4,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,2,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,2,4,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,2,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,2,5,1.0,1.0
+Raw 7,Random Forest,SNR 30 dB,2,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,2,5,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,2,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,2,5,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,2,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,2,1,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,2,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,2,1,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,2,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,2,1,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,2,2,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,2,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,2,2,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,2,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,2,2,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,2,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,2,3,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,2,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,2,3,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,2,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,2,3,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,2,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,2,4,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,2,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,2,4,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,2,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,2,4,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,2,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,2,5,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,2,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,2,5,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,2,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,2,5,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,2,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,2,1,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,2,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,2,1,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,2,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,2,1,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,2,2,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,2,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,2,2,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,2,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,2,2,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,2,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,2,3,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,2,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,2,3,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,2,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,2,3,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,2,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,2,4,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,2,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,2,4,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,2,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,2,4,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,2,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,2,5,1.0,1.0
+Raw 7,Random Forest,SNR 10 dB,2,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,2,5,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,2,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,2,5,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,2,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,2,1,0.9741379310344828,0.9740685543964231
+Raw 7,Random Forest,SNR 5 dB,2,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,2,1,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,2,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,2,1,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,2,2,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 5 dB,2,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,2,2,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,2,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,2,2,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,2,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,2,3,0.9827586206896551,0.9827380952380953
+Raw 7,Random Forest,SNR 5 dB,2,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,2,3,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,2,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,2,3,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,2,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,2,4,0.9827586206896551,0.9827380952380953
+Raw 7,Random Forest,SNR 5 dB,2,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,2,4,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,SNR 5 dB,2,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,2,4,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,2,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,2,5,0.9913793103448276,0.9913767469521261
+Raw 7,Random Forest,SNR 5 dB,2,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,2,5,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,2,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,2,5,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,2,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,2,1,0.7844827586206896,0.7353048557867835
+Raw 7,Random Forest,SNR 0 dB,2,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,2,1,0.5258620689655172,0.42519358407079644
+Raw 33,Random Forest,SNR 0 dB,2,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,2,1,0.5775862068965517,0.5274484000996544
+Normalized 33,Random Forest,SNR 0 dB,2,1,0.5,0.39940476190476193
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,2,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,2,2,0.7672413793103449,0.7028462998102467
+Raw 7,Random Forest,SNR 0 dB,2,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,2,2,0.5431034482758621,0.4541600423953365
+Raw 33,Random Forest,SNR 0 dB,2,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,2,2,0.5775862068965517,0.5252252760015302
+Normalized 33,Random Forest,SNR 0 dB,2,2,0.46551724137931033,0.3523148148148148
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,2,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,2,3,0.7672413793103449,0.7028462998102467
+Raw 7,Random Forest,SNR 0 dB,2,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,2,3,0.5344827586206896,0.44007034632034636
+Raw 33,Random Forest,SNR 0 dB,2,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,2,3,0.5603448275862069,0.5164499828288279
+Normalized 33,Random Forest,SNR 0 dB,2,3,0.47413793103448276,0.36999688764394645
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,2,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,2,4,0.7931034482758621,0.7503586800573888
+Raw 7,Random Forest,SNR 0 dB,2,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,2,4,0.5344827586206896,0.44007034632034636
+Raw 33,Random Forest,SNR 0 dB,2,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,2,4,0.6379310344827587,0.6181271777003484
+Normalized 33,Random Forest,SNR 0 dB,2,4,0.4827586206896552,0.3982211814546217
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,2,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,2,5,0.7672413793103449,0.7028462998102467
+Raw 7,Random Forest,SNR 0 dB,2,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 0 dB,2,5,0.5258620689655172,0.42519358407079644
+Raw 33,Random Forest,SNR 0 dB,2,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,2,5,0.5948275862068966,0.538774355242946
+Normalized 33,Random Forest,SNR 0 dB,2,5,0.5,0.410837689659569
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,2,5,1.0,1.0
+Raw 7,Logistic Regression,Gain 0.5x,2,1,0.75,0.6666666666666666
+Raw 7,Random Forest,Gain 0.5x,2,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Gain 0.5x,2,1,1.0,1.0
+Raw 33,Random Forest,Gain 0.5x,2,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 0.5x,2,1,1.0,1.0
+Normalized 33,Random Forest,Gain 0.5x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 0.5x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 0.5x,2,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 1.5x,2,1,1.0,1.0
+Raw 7,Random Forest,Gain 1.5x,2,1,0.9310344827586207,0.9302294197031039
+Raw 33,Logistic Regression,Gain 1.5x,2,1,1.0,1.0
+Raw 33,Random Forest,Gain 1.5x,2,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 1.5x,2,1,1.0,1.0
+Normalized 33,Random Forest,Gain 1.5x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 1.5x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 1.5x,2,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 2x,2,1,0.75,0.6666666666666666
+Raw 7,Random Forest,Gain 2x,2,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Gain 2x,2,1,1.0,1.0
+Raw 33,Random Forest,Gain 2x,2,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 2x,2,1,1.0,1.0
+Normalized 33,Random Forest,Gain 2x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 2x,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 2x,2,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,2,1,0.75,0.6666666666666666
+Raw 7,Random Forest,Combined disturbance,2,1,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,2,1,0.9655172413793104,0.965352449223417
+Raw 33,Random Forest,Combined disturbance,2,1,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,2,1,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,2,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,2,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,2,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,2,2,0.75,0.6666666666666666
+Raw 7,Random Forest,Combined disturbance,2,2,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,2,2,0.9827586206896551,0.9827380952380953
+Raw 33,Random Forest,Combined disturbance,2,2,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,2,2,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,2,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,2,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,2,2,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,2,3,0.75,0.6666666666666666
+Raw 7,Random Forest,Combined disturbance,2,3,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,2,3,0.9741379310344828,0.9740685543964233
+Raw 33,Random Forest,Combined disturbance,2,3,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,2,3,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,2,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,2,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,2,3,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,2,4,0.75,0.6666666666666666
+Raw 7,Random Forest,Combined disturbance,2,4,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,2,4,1.0,1.0
+Raw 33,Random Forest,Combined disturbance,2,4,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,2,4,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,2,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,2,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,2,4,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,2,5,0.75,0.6666666666666666
+Raw 7,Random Forest,Combined disturbance,2,5,0.25,0.16666666666666666
+Raw 33,Logistic Regression,Combined disturbance,2,5,0.9913793103448276,0.9913767469521261
+Raw 33,Random Forest,Combined disturbance,2,5,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,2,5,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,2,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,2,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,2,5,1.0,1.0
+Raw 7,Logistic Regression,Clean,3,1,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,Clean,3,1,1.0,1.0
+Raw 33,Logistic Regression,Clean,3,1,1.0,1.0
+Raw 33,Random Forest,Clean,3,1,1.0,1.0
+Normalized 33,Logistic Regression,Clean,3,1,1.0,1.0
+Normalized 33,Random Forest,Clean,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Clean,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Clean,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,3,1,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 30 dB,3,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,3,1,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,3,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,3,1,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,3,2,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 30 dB,3,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,3,2,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,3,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,3,2,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,3,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,3,3,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 30 dB,3,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,3,3,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,3,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,3,3,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,3,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,3,4,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 30 dB,3,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,3,4,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,3,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,3,4,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,3,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 30 dB,3,5,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 30 dB,3,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 30 dB,3,5,1.0,1.0
+Raw 33,Random Forest,SNR 30 dB,3,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 30 dB,3,5,1.0,1.0
+Normalized 33,Random Forest,SNR 30 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 30 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 30 dB,3,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,3,1,1.0,1.0
+Raw 7,Random Forest,SNR 20 dB,3,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,3,1,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,3,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,3,1,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,3,2,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 20 dB,3,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,3,2,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,3,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,3,2,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,3,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,3,3,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 20 dB,3,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,3,3,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,3,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,3,3,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,3,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,3,4,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 20 dB,3,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,3,4,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,3,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,3,4,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,3,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 20 dB,3,5,0.9914529914529915,0.9915156744319815
+Raw 7,Random Forest,SNR 20 dB,3,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 20 dB,3,5,1.0,1.0
+Raw 33,Random Forest,SNR 20 dB,3,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 20 dB,3,5,1.0,1.0
+Normalized 33,Random Forest,SNR 20 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 20 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 20 dB,3,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,3,1,0.9914529914529915,0.9915254237288136
+Raw 7,Random Forest,SNR 10 dB,3,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,3,1,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,3,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,3,1,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,3,2,0.9658119658119658,0.9660138248847926
+Raw 7,Random Forest,SNR 10 dB,3,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,3,2,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,3,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,3,2,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,3,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,3,3,0.9658119658119658,0.9660919540229884
+Raw 7,Random Forest,SNR 10 dB,3,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,3,3,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,3,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,3,3,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,3,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,3,4,0.9743589743589743,0.9745470232959448
+Raw 7,Random Forest,SNR 10 dB,3,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,3,4,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,3,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,3,4,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,3,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 10 dB,3,5,0.9829059829059829,0.9830459770114943
+Raw 7,Random Forest,SNR 10 dB,3,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 10 dB,3,5,1.0,1.0
+Raw 33,Random Forest,SNR 10 dB,3,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 10 dB,3,5,1.0,1.0
+Normalized 33,Random Forest,SNR 10 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 10 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 10 dB,3,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,3,1,0.8290598290598291,0.8151629072681704
+Raw 7,Random Forest,SNR 5 dB,3,1,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,3,1,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,3,1,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,3,1,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,3,2,0.7948717948717948,0.7601626016260162
+Raw 7,Random Forest,SNR 5 dB,3,2,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,3,2,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,3,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,3,2,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,3,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,3,3,0.8290598290598291,0.8108974358974359
+Raw 7,Random Forest,SNR 5 dB,3,3,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,3,3,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,3,3,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,3,3,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,3,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,3,4,0.8034188034188035,0.773606940273607
+Raw 7,Random Forest,SNR 5 dB,3,4,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,3,4,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,3,4,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,3,4,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,3,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 5 dB,3,5,0.811965811965812,0.7865131578947369
+Raw 7,Random Forest,SNR 5 dB,3,5,1.0,1.0
+Raw 33,Logistic Regression,SNR 5 dB,3,5,1.0,1.0
+Raw 33,Random Forest,SNR 5 dB,3,5,1.0,1.0
+Normalized 33,Logistic Regression,SNR 5 dB,3,5,1.0,1.0
+Normalized 33,Random Forest,SNR 5 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,SNR 5 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 5 dB,3,5,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,3,1,0.7521367521367521,0.6827956989247311
+Raw 7,Random Forest,SNR 0 dB,3,1,0.9316239316239316,0.9312354312354313
+Raw 33,Logistic Regression,SNR 0 dB,3,1,0.5128205128205128,0.4073369565217391
+Raw 33,Random Forest,SNR 0 dB,3,1,0.9914529914529915,0.9913767469521261
+Normalized 33,Logistic Regression,SNR 0 dB,3,1,0.6752136752136753,0.6464064992025518
+Normalized 33,Random Forest,SNR 0 dB,3,1,0.49572649572649574,0.4029494810744811
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,3,1,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,3,2,0.7435897435897436,0.6624293785310734
+Raw 7,Random Forest,SNR 0 dB,3,2,0.9145299145299145,0.913235294117647
+Raw 33,Logistic Regression,SNR 0 dB,3,2,0.49572649572649574,0.37393162393162394
+Raw 33,Random Forest,SNR 0 dB,3,2,1.0,1.0
+Normalized 33,Logistic Regression,SNR 0 dB,3,2,0.7008547008547008,0.6860048727638012
+Normalized 33,Random Forest,SNR 0 dB,3,2,0.4444444444444444,0.3460913070669168
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,3,2,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,3,3,0.7435897435897436,0.6624293785310734
+Raw 7,Random Forest,SNR 0 dB,3,3,0.9401709401709402,0.9403583532695374
+Raw 33,Logistic Regression,SNR 0 dB,3,3,0.5213675213675214,0.425109649122807
+Raw 33,Random Forest,SNR 0 dB,3,3,0.9914529914529915,0.9913767469521261
+Normalized 33,Logistic Regression,SNR 0 dB,3,3,0.7350427350427351,0.7268033439440745
+Normalized 33,Random Forest,SNR 0 dB,3,3,0.5213675213675214,0.44505012531328325
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,3,3,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,3,4,0.7521367521367521,0.6827956989247311
+Raw 7,Random Forest,SNR 0 dB,3,4,0.9401709401709402,0.9403583532695374
+Raw 33,Logistic Regression,SNR 0 dB,3,4,0.5042735042735043,0.3911290322580645
+Raw 33,Random Forest,SNR 0 dB,3,4,0.9829059829059829,0.9827380952380953
+Normalized 33,Logistic Regression,SNR 0 dB,3,4,0.7008547008547008,0.6923535535680173
+Normalized 33,Random Forest,SNR 0 dB,3,4,0.47863247863247865,0.39094596171802054
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,3,4,1.0,1.0
+Raw 7,Logistic Regression,SNR 0 dB,3,5,0.7435897435897436,0.6647727272727273
+Raw 7,Random Forest,SNR 0 dB,3,5,0.8974358974358975,0.896614414996768
+Raw 33,Logistic Regression,SNR 0 dB,3,5,0.49572649572649574,0.37393162393162394
+Raw 33,Random Forest,SNR 0 dB,3,5,0.9829059829059829,0.9827380952380953
+Normalized 33,Logistic Regression,SNR 0 dB,3,5,0.6923076923076923,0.675018031013343
+Normalized 33,Random Forest,SNR 0 dB,3,5,0.42735042735042733,0.33266666666666667
+Normalized 33 + Augmentation,Logistic Regression,SNR 0 dB,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,SNR 0 dB,3,5,1.0,1.0
+Raw 7,Logistic Regression,Gain 0.5x,3,1,0.7435897435897436,0.6622807017543859
+Raw 7,Random Forest,Gain 0.5x,3,1,0.24786324786324787,0.16666666666666666
+Raw 33,Logistic Regression,Gain 0.5x,3,1,1.0,1.0
+Raw 33,Random Forest,Gain 0.5x,3,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 0.5x,3,1,1.0,1.0
+Normalized 33,Random Forest,Gain 0.5x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 0.5x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 0.5x,3,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 1.5x,3,1,0.7435897435897436,0.6647727272727273
+Raw 7,Random Forest,Gain 1.5x,3,1,0.5897435897435898,0.5522727272727272
+Raw 33,Logistic Regression,Gain 1.5x,3,1,1.0,1.0
+Raw 33,Random Forest,Gain 1.5x,3,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 1.5x,3,1,1.0,1.0
+Normalized 33,Random Forest,Gain 1.5x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 1.5x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 1.5x,3,1,1.0,1.0
+Raw 7,Logistic Regression,Gain 2x,3,1,0.7435897435897436,0.6647727272727273
+Raw 7,Random Forest,Gain 2x,3,1,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Gain 2x,3,1,1.0,1.0
+Raw 33,Random Forest,Gain 2x,3,1,1.0,1.0
+Normalized 33,Logistic Regression,Gain 2x,3,1,1.0,1.0
+Normalized 33,Random Forest,Gain 2x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Gain 2x,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Gain 2x,3,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,3,1,0.7350427350427351,0.6561494742248534
+Raw 7,Random Forest,Combined disturbance,3,1,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Combined disturbance,3,1,0.9914529914529915,0.9913767469521261
+Raw 33,Random Forest,Combined disturbance,3,1,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,3,1,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,3,1,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,3,1,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,3,1,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,3,2,0.7350427350427351,0.6561494742248534
+Raw 7,Random Forest,Combined disturbance,3,2,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Combined disturbance,3,2,0.9572649572649573,0.9565738244983528
+Raw 33,Random Forest,Combined disturbance,3,2,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,3,2,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,3,2,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,3,2,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,3,2,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,3,3,0.7350427350427351,0.6561494742248534
+Raw 7,Random Forest,Combined disturbance,3,3,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Combined disturbance,3,3,0.9572649572649573,0.9565738244983528
+Raw 33,Random Forest,Combined disturbance,3,3,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,3,3,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,3,3,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,3,3,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,3,3,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,3,4,0.7435897435897436,0.6647727272727273
+Raw 7,Random Forest,Combined disturbance,3,4,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Combined disturbance,3,4,0.9658119658119658,0.965352449223417
+Raw 33,Random Forest,Combined disturbance,3,4,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,3,4,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,3,4,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,3,4,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,3,4,1.0,1.0
+Raw 7,Logistic Regression,Combined disturbance,3,5,0.7435897435897436,0.6647727272727273
+Raw 7,Random Forest,Combined disturbance,3,5,0.24786324786324787,0.16477272727272727
+Raw 33,Logistic Regression,Combined disturbance,3,5,0.9658119658119658,0.965352449223417
+Raw 33,Random Forest,Combined disturbance,3,5,1.0,1.0
+Normalized 33,Logistic Regression,Combined disturbance,3,5,1.0,1.0
+Normalized 33,Random Forest,Combined disturbance,3,5,1.0,1.0
+Normalized 33 + Augmentation,Logistic Regression,Combined disturbance,3,5,1.0,1.0
+Normalized 33 + Augmentation,Random Forest,Combined disturbance,3,5,1.0,1.0

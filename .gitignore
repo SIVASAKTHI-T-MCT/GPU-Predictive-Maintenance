@@ -40,3 +40,6 @@ build/
 
 /benchmark
 /benchmark_pinned
+
+/benchmark_streams
+/benchmark_precision

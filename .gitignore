@@ -1,0 +1,35 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets
+data/
+*.mat
+*.npy
+*.npz
+
+# Build artifacts
+build/
+*.o
+*.so
+*.out
+*.exe
+
+# Trained models
+*.pkl
+*.joblib
+*.pt
+*.onnx
+
+# Profiling files
+*.nsys-rep
+*.ncu-rep
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+.cache/

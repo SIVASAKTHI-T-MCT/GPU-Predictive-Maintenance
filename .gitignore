@@ -49,3 +49,5 @@ build/
 
 /fft_engine
 /gpu_fft_amplitudes.bin
+
+/inference_engine

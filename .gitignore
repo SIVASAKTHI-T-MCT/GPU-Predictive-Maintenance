@@ -54,3 +54,5 @@ build/
 
 /predict_cuda
 /libcuda_predict.so
+
+/libcuda_features.so

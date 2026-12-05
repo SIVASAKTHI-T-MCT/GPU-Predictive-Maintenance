@@ -1,0 +1,4 @@
+model,test_windows,correct_predictions,accuracy,macro_f1_fault_classes,false_healthy_predictions,false_healthy_rate
+Random Forest,696,428,0.6149425287356322,0.603797100719364,0,0.0
+Python Logistic Regression,696,381,0.5474137931034483,0.5626933591305938,6,0.008620689655172414
+CUDA Logistic Regression,696,381,0.5474137931034483,0.5626933591305938,6,0.008620689655172414

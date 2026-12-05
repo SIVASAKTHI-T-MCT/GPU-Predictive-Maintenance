@@ -1,0 +1,49 @@
+model,recording_id,defect_size_inch,motor_load_hp,actual_label,majority_prediction,correct,window_accuracy
+Random Forest,169,0.014,0,1,2,False,0.0
+CUDA Logistic Regression,169,0.014,0,1,3,False,0.0
+Random Forest,170,0.014,1,1,2,False,0.06896551724137931
+CUDA Logistic Regression,170,0.014,1,1,3,False,0.0
+Random Forest,171,0.014,2,1,2,False,0.0
+CUDA Logistic Regression,171,0.014,2,1,3,False,0.0
+Random Forest,172,0.014,3,1,2,False,0.0
+CUDA Logistic Regression,172,0.014,3,1,3,False,0.0
+Random Forest,185,0.014,0,2,2,True,1.0
+CUDA Logistic Regression,185,0.014,0,2,3,False,0.3448275862068966
+Random Forest,186,0.014,1,2,2,True,1.0
+CUDA Logistic Regression,186,0.014,1,2,3,False,0.3793103448275862
+Random Forest,187,0.014,2,2,2,True,1.0
+CUDA Logistic Regression,187,0.014,2,2,2,True,0.5517241379310345
+Random Forest,188,0.014,3,2,2,True,1.0
+CUDA Logistic Regression,188,0.014,3,2,3,False,0.2413793103448276
+Random Forest,197,0.014,0,3,2,False,0.0
+CUDA Logistic Regression,197,0.014,0,3,2,False,0.0
+Random Forest,198,0.014,1,3,2,False,0.0
+CUDA Logistic Regression,198,0.014,1,3,2,False,0.0
+Random Forest,199,0.014,2,3,2,False,0.0
+CUDA Logistic Regression,199,0.014,2,3,2,False,0.0
+Random Forest,200,0.014,3,3,2,False,0.0
+CUDA Logistic Regression,200,0.014,3,3,2,False,0.20689655172413793
+Random Forest,209,0.021,0,1,1,True,1.0
+CUDA Logistic Regression,209,0.021,0,1,1,True,1.0
+Random Forest,210,0.021,1,1,1,True,1.0
+CUDA Logistic Regression,210,0.021,1,1,1,True,1.0
+Random Forest,211,0.021,2,1,1,True,1.0
+CUDA Logistic Regression,211,0.021,2,1,1,True,1.0
+Random Forest,212,0.021,3,1,1,True,1.0
+CUDA Logistic Regression,212,0.021,3,1,1,True,1.0
+Random Forest,222,0.021,0,2,2,True,1.0
+CUDA Logistic Regression,222,0.021,0,2,2,True,0.7241379310344828
+Random Forest,223,0.021,1,2,2,True,1.0
+CUDA Logistic Regression,223,0.021,1,2,2,True,0.6896551724137931
+Random Forest,224,0.021,2,2,2,True,1.0
+CUDA Logistic Regression,224,0.021,2,2,2,True,1.0
+Random Forest,225,0.021,3,2,2,True,1.0
+CUDA Logistic Regression,225,0.021,3,2,2,True,1.0
+Random Forest,234,0.021,0,3,3,True,0.7586206896551724
+CUDA Logistic Regression,234,0.021,0,3,3,True,1.0
+Random Forest,235,0.021,1,3,3,True,0.6551724137931034
+CUDA Logistic Regression,235,0.021,1,3,3,True,1.0
+Random Forest,236,0.021,2,3,3,True,0.6551724137931034
+CUDA Logistic Regression,236,0.021,2,3,3,True,1.0
+Random Forest,237,0.021,3,3,3,True,0.6206896551724138
+CUDA Logistic Regression,237,0.021,3,3,3,True,1.0

@@ -1,0 +1,6 @@
+model,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,mean_fold_accuracy,std_fold_accuracy,mean_fold_f1
+Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+Extra Trees,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+MLP Neural Network,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0
+SVM,0.9844444444444445,0.9845937179924888,0.9857723577235773,0.9845937179924888,0.984796875031662,0.9826732673267327,0.030010781319262703,0.9837428774928775

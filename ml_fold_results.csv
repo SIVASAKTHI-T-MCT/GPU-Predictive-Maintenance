@@ -1,0 +1,21 @@
+model,fold,test_motor_load_hp,train_windows,test_windows,accuracy,macro_f1
+Logistic Regression,1,0,349,101,1.0,1.0
+Logistic Regression,2,1,334,116,1.0,1.0
+Logistic Regression,3,2,334,116,1.0,1.0
+Logistic Regression,4,3,333,117,1.0,1.0
+SVM,1,0,349,101,0.9306930693069307,0.9349715099715099
+SVM,2,1,334,116,1.0,1.0
+SVM,3,2,334,116,1.0,1.0
+SVM,4,3,333,117,1.0,1.0
+Random Forest,1,0,349,101,1.0,1.0
+Random Forest,2,1,334,116,1.0,1.0
+Random Forest,3,2,334,116,1.0,1.0
+Random Forest,4,3,333,117,1.0,1.0
+Extra Trees,1,0,349,101,1.0,1.0
+Extra Trees,2,1,334,116,1.0,1.0
+Extra Trees,3,2,334,116,1.0,1.0
+Extra Trees,4,3,333,117,1.0,1.0
+MLP Neural Network,1,0,349,101,1.0,1.0
+MLP Neural Network,2,1,334,116,1.0,1.0
+MLP Neural Network,3,2,334,116,1.0,1.0
+MLP Neural Network,4,3,333,117,1.0,1.0

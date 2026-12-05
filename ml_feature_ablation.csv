@@ -1,0 +1,4 @@
+feature_set,features,mean_macro_f1,std_macro_f1
+Time only,7,1.0,0.0
+Time + FFT,21,1.0,0.0
+Time + FFT + Envelope,33,1.0,0.0
